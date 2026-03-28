@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    padding: 40px 20px;
+    
+    background-color: white;
+}
+
+.container{
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+    gap: 30px;
+    background: white;
+    border-radius: 10px;
+    min-height: 600px;
+    overflow: hidden;
+}
+
+aside, main {
+    background: rgb(246, 188, 188);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    padding: 30px;
+}
+
+
+aside{
+    background: white;
+    text-align: center;
+    border-right: 1px solid white;
+    width: 350px;
+    border: 1px solid rgb(121, 197, 150);
+}
+.photo-upload {
+    width: 100%;
+    height: 220px;
+    border: 2px dashed #e39a9a;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: #f9fafb;
+    margin-bottom: 10px;
+}
+.photo-upload img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.upload-label {
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: #fff;
+    margin-top: 4px;
+    font-weight: 600;
+    color: #333;
+}
+.upload-label:hover{
+    background: rgb(189, 222, 187);
+}
+.upload{    
+    display: none;
+}
+main{
+    min-width: 320px;
+    background-color: white;
+    border: 1px solid rgb(84, 118, 109);
+
+}
+
+input, textarea, select{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid rgb(62, 72, 65);
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.personalinfo > div {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.personalinfo input[name="job_title"],
+.personalinfo input[name="street"] {
+    width: 100%;
+}
+
+.personalinfo input[name="city"] {
+    width: 65%;
+}
+
+.personalinfo input[name="zip_code"] {
+    width: 33%;
+}
+
+.personalinfo input[type="email"],
+.personalinfo input[type="tel"],
+.personalinfo input[name="firstname"],
+.personalinfo input[name="lastname"] {
+    width: calc(50% - 5px);
+}
+
+input, textarea {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+textarea {
+    white-space: normal;
+    word-wrap: break-word;
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+input:focus, textarea:focus {
+    border-color: #3c4048;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;}
+
+button{
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: white;
+    border: none;
+    box-shadow: 0 3px 3px rgba(0, 0, 0, 0.262);
+    cursor: pointer;
+}
+
+button:hover{
+    background: rgb(111, 172, 111);
+}
+.submit-btn{
+    width: 100%;
+    padding: 20px;
+}
+
+#addSkill {
+    background: #a7e6a1;
+    margin-top: 10px;
+}
+
+#addSkill:hover {
+    background: #e2dbbb;
+}
+
+.skills {
+    margin-top: 25px;
+}
+
+#skillsContainer input {
+    margin-bottom: 8px;
+}
+
+
+.loading-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading-box {
+    width: min(320px, 90vw);
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+    padding: 20px;
+    text-align: center;
+}
+
+.loading-image {
+    display: block;
+    margin: 0 auto 12px;
+    max-width: 140px;
+    max-height: 140px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.loading-text {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.loading-subtext {
+    color: #4b5563;
+    font-size: 0.95rem;
+}
